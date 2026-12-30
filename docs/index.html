@@ -3,7 +3,7 @@
 </style></head><body><header><h1>Navalsig &amp; Bloemfontein News</h1><p>Local news links, community updates and original sources.</p></header><main>
 <div class="status"><span><strong>Scan schedule:</strong> every 5 minutes</span><span id="last">Awaiting first update</span><span id="health"></span></div>
 <div class="toolbar"><div class="filters"><button class="filter selected" data-filter="all">All news</button><button class="filter" data-filter="Navalsig">Navalsig</button><button class="filter" data-filter="Bloemfontein / Mangaung">Bloemfontein / Mangaung</button></div><input id="search" type="search" placeholder="Search news" aria-label="Search news"></div>
-<div id="feed"><div class="empty">Loading news…</div></div><div class="foot"><a href="feed.xml">RSS feed</a> · Headlines are attributed to their publishers. Read the original reports. Search matches are not independent verification.</div>
+<div id="feed"><div class="empty">Loading news…</div></div><div class="foot"><a href="https://raw.githubusercontent.com/softfarm-cmyk/navalsig-bloemfontein-news/main/docs/feed.xml">RSS feed</a> · Headlines are attributed to their publishers. Read the original reports. Search matches are not independent verification.</div>
 </main><script>
 const root=document.getElementById('feed'),search=document.getElementById('search');let stories=[],selected='all';
 const format=v=>new Intl.DateTimeFormat('en-ZA',{dateStyle:'medium',timeStyle:'short',timeZone:'Africa/Johannesburg'}).format(new Date(v));
@@ -17,6 +17,6 @@ function render(){
   actions.append(read,copy);d.append(meta,h,actions);root.append(d);
  }
 }
-async function load(){try{const res=await fetch('feed.json',{cache:'no-store'});if(!res.ok)throw Error();const data=await res.json();stories=data.articles||[];document.getElementById('last').textContent=data.lastScan?'Last recorded update: '+format(data.lastScan):'Awaiting first scan';document.getElementById('health').textContent=data.sourceHealth?.length&&data.sourceHealth.some(s=>!s.ok)?'One or more sources unavailable':'';render()}catch{root.innerHTML='<div class="empty">Feed not yet available. Check the scheduled workflow.</div>'}}
+async function load(){try{const res=await fetch('https://raw.githubusercontent.com/softfarm-cmyk/navalsig-bloemfontein-news/main/docs/feed.json',{cache:'no-store'});if(!res.ok)throw Error();const data=await res.json();stories=data.articles||[];document.getElementById('last').textContent=data.lastScan?'Last recorded update: '+format(data.lastScan):'Awaiting first scan';document.getElementById('health').textContent=(data.sourceHealth||[]).map(s=>s.name+': '+(s.ok?s.count+' results':'Unavailable')).join(' · ');render()}catch{root.innerHTML='<div class="empty">Feed not yet available. Check the scheduled workflow.</div>'}}
 document.querySelectorAll('.filter').forEach(b=>b.onclick=()=>{selected=b.dataset.filter;document.querySelectorAll('.filter').forEach(x=>x.classList.toggle('selected',x===b));render()});search.addEventListener('input',render);load();setInterval(load,60000)
 </script></body></html>
