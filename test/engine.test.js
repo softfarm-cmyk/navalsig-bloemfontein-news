@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {INITIAL,ingest,reserve,publish,publicFeed} from '../src/engine.js';
+import {INITIAL,ingest,reserve,publish,publicFeed,verifyFacebookPage} from '../src/engine.js';
 const now=Date.parse('2026-12-30T08:00:00Z');
 const article=(title,status='eligible',location='Navalsig')=>({fingerprint:title.toLowerCase(),title,source:'OFM',url:'https://example.com/'+encodeURIComponent(title),published_at:new Date(now-100000).toISOString(),location,status,review_reason:status==='review'?'Review required':''});
 const health=[{name:'test',ok:true,count:2}];
@@ -24,4 +24,18 @@ test('only current run reservation can post and credentials never saved',async()
 test('Navalsig takes priority over broader city stories',()=>{
  const s=ingest({...INITIAL,initialized:true},[article('City new event','eligible','Bloemfontein / Mangaung'),article('Navalsig community event')],health,now);
  const reserved=reserve(s,'run-1',now);assert.equal(reserved.articles.find(x=>x.status==='posting').location,'Navalsig');
+});
+test('Facebook preflight accepts only a matching Page identity and never puts credentials in URLs',async()=>{
+ const config={pageId:'123',version:'v26.0',token:'secret-test-token'};
+ const match=async (url,options)=>{
+  assert.equal(url,'https://graph.facebook.com/v26.0/me?fields=id%2Cname');
+  assert.ok(!url.includes(config.token));
+  assert.equal(options.headers.Authorization,'Bearer '+config.token);
+  return Response.json({id:'123',name:'Navalsig & Bloemfontein News'});
+ };
+ assert.equal(await verifyFacebookPage(config,match),true);
+ assert.equal(await verifyFacebookPage(config,async()=>Response.json({id:'124',name:'Navalsig & Bloemfontein News'})),false);
+ assert.equal(await verifyFacebookPage(config,async()=>Response.json({id:'123',name:'Personal profile'})),false);
+ assert.equal(await verifyFacebookPage(config,async()=>Response.json({}, {status:401})),false);
+ assert.equal(await verifyFacebookPage({...config,token:''},match),false);
 });
