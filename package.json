@@ -1,0 +1,1 @@
+{"name":"navalsig-bloemfontein-news","private":true,"type":"module","scripts":{"test":"node --test","scan":"node src/runner.js scan"}}
