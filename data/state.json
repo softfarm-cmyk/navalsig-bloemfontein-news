@@ -1,7 +1,113 @@
 {
-  "initialized": false,
-  "seen": {},
-  "articles": [],
-  "lastScan": null,
-  "sourceHealth": []
+  "initialized": true,
+  "seen": {
+    "a09f0f748ab3921c2c1f7f2088989a6550d84a73bc83851467282358fb4b2517": "2026-12-30T08:18:04.492Z",
+    "9279830d24ceea4b96f0d675cbaf6d71cf9d54762f615720407769fca1526ef9": "2026-12-30T08:18:04.492Z",
+    "1007a4c81ad95bcc874eab3e006b120288f1d6b95109d6cd65365e5f2c5f8523": "2026-12-30T08:18:04.492Z",
+    "5b7baf5700b1881e0f52a4e7f8e1cb308a76eb33dabddaab888877a8ef4f4f78": "2026-12-30T08:18:04.492Z",
+    "e84c9bcce62b49fb4ba0fd0b61f03ef28cceb39b265a96b711e4787dc48bb67a": "2026-12-30T08:18:04.492Z",
+    "8fb5dc0341395312bd74fb1b897708eee328f66f557cfaf624dd58a9f6b68092": "2026-12-30T08:18:04.492Z",
+    "87863889199bfae66507c9e56bfadf9948b18cfe3e8d6600658248d8df162fdf": "2026-12-30T08:18:04.492Z",
+    "d3a5610263d1b4c0e45d99d4a3a302fdc3078ff96ea68415f7368a624ceb8912": "2026-12-30T08:18:04.492Z",
+    "26e57f3dcbee598b2d4d0620194e503fdc1f2074723e10a5ea710bce79b8dd91": "2026-12-30T08:18:04.492Z",
+    "7ed3862652e1af43c51911f61fc364dff1938b40d927fdcc038ba6889ebed148": "2026-12-30T08:18:04.492Z",
+    "dd34fba47c02d223511320d573f9a5647dd194eeeb8b6575a36e09a535864d6f": "2026-12-30T08:18:04.492Z",
+    "24389bdb0fada03bad55871051a7ddaa6c36d1c8f3b4e4432fb836a804229aae": "2026-12-30T08:18:04.492Z",
+    "e9ce5c012b2d516b9ab853294ec00b990d1a322e8afe4b988104a0c639663783": "2026-12-30T08:18:04.492Z",
+    "2f76b8bd7d8c2bc199d19742342a51ac8a56ee42375ad4f591c87421e91e11ea": "2026-12-30T08:18:04.492Z",
+    "d2dd7206a639b51f31d5ed6ffcfac72139f2965b17d53e89df4b49df51382b84": "2026-12-30T08:18:04.492Z",
+    "600262b2ab72b45b5bdd1c5cffa7e785c4a25086408dcfc5c08c46564d40681b": "2026-12-30T08:18:04.492Z",
+    "df3c5f710f89bb9d8af68de7bd15020db55b4150f5c887883cb78b3823b55312": "2026-12-30T08:18:04.492Z",
+    "dd4048caca100b3075c25ea584233d1e0ab4cccb077370dc9964aeae00b49afe": "2026-12-30T08:18:04.492Z",
+    "e01282f70bce5b8ebddcaaf18a49803cbe6036a4c8d7ae527c9f7c70251503c5": "2026-12-30T08:18:04.492Z",
+    "a8a64cd36e1817d0e15d3a99d3a5b8843c6632c13cba42c6409170462dadb145": "2026-12-30T08:18:04.492Z",
+    "c29bed4f94f594dd3b4056f910c81b81827003d6c2580561a651310ead7e51f6": "2026-12-30T08:18:04.492Z",
+    "b1695d07ff28e46f78d76efe36f75adb87eb7589de4d8cb556d069bf8a2ea601": "2026-12-30T08:18:04.492Z",
+    "19ebd857ca947343422e9cdaa881aae80644735a0aaa1e5c037749fd5a1bc08d": "2026-12-30T08:18:04.492Z",
+    "c97c3d78bc7cf36b7c3bcef31eaac450d91de3eb680aa283b1d61af84720c82f": "2026-12-30T08:18:04.492Z",
+    "7bbcad94c9fa211f8d7be54b1518291bd44e78c1e32790dd4240b21d8cafb6e2": "2026-12-30T08:18:04.492Z",
+    "7a9711ca69d73a5e0abe38db1f26c83f6c02370ef18d1ad09761ae7fc38c4a00": "2026-12-30T08:18:04.492Z",
+    "592cb4eb9a90903121edf38d66b328f64892b428664213d6f1800150e19b4dc9": "2026-12-30T08:18:04.492Z",
+    "8cda593f5000fa790ab44238b6bdb0875678c4bca2829f53d270999dcb2d3df6": "2026-12-30T08:18:04.492Z",
+    "cd934b5b679d2872e9835de3c62d565ab22402622ce89d44b6c2db52de9744c7": "2026-12-30T08:18:04.492Z",
+    "90556c02cbcc860e11de985adf0433a1d5aa019e59901d7cfd34577a5398a104": "2026-12-30T08:18:04.492Z",
+    "67ef3288f723bfa43bbdcdbd145f5433e5142b3eb7730f118292a4fe99cdf399": "2026-12-30T08:18:04.492Z",
+    "990f83a0e8e1a178d90c5e11849a7163a1b0e3a98abef833457694b9bff0c9c9": "2026-12-30T08:18:04.492Z",
+    "88a69396b317f1823b1713c78ff53b1276f91aef386a647a48898bb52ecb80bf": "2026-12-30T08:18:04.492Z",
+    "1abb7860d0f0ef5b441ab8dbd2098e4e6c91d9cf39298692f03b9bae5fccb1ca": "2026-12-30T08:18:04.492Z",
+    "567eb47964dfc02fe38b384ae4dd991a6223074db0800cf0bbf5b72fef516bbc": "2026-12-30T08:18:04.492Z",
+    "695791f614dfdc5d4e7580586bf893dfceef9a7b935a7d186d3282445c49bf5e": "2026-12-30T08:18:04.492Z",
+    "cf716e375dba32b7deae39ef6d7273681efb8c61171f27d381e62ebd4deffb76": "2026-12-30T08:18:04.492Z",
+    "4a18eebdd85785d7ba439005d1703ff08c746e85c838789c7e43be0e9547595e": "2026-12-30T08:18:04.492Z"
+  },
+  "articles": [
+    {
+      "title": "MEC Mahlatsi condemns laundry vandalism that threatens hospital services in Bloemfontein",
+      "source": "https://novanews.co.za/",
+      "source_domain": "novanews.co.za",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSWpmOWpmUkVqSFNVR0t0ckVMTzVQcTZKdEZ3SjktOEE1OWZsNzNaNDBNbVVYT01kWU1WSXpEVnB0Tm9USW5pMkNYZFdBNFpNQm93UXlWRXJXczFEQlg3enlIUk8xOE4tRUZRajRsb0ZsRHNmdzUzOU5BUlpBS1N0WHFvZ1IwakJKWkk1YkRZRDE2dEhEN2JBOXF0aElxRUtDLXdrN01ibGk1ZlNnVWtkUmtn?oc=5",
+      "published_at": "2026-12-30T05:00:00.000Z",
+      "location": "Bloemfontein / Mangaung",
+      "status": "baseline",
+      "id": "592cb4eb9a90903121edf38d66b328f64892b428664213d6f1800150e19b4dc9",
+      "discovered_at": "2026-12-30T08:18:04.492Z"
+    },
+    {
+      "title": "Mangaung says wants to better utilise municipality owned properties",
+      "source": "SABC News",
+      "source_domain": "sabcnews.com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY1dCRmMzczZQVWE0djRibE9HNExvTVU0WE1BdUVFYmVoZHZBeUJuWWkwdGw5RUF5TDVfMWk4T21paHdkdnFoWmpLN3NQb1NmMUNSVFhxTTJCSjVWR1hkZ0Y0emlLN1hwOHQxMWJuNFR2QUNXNWJaSFRUSU8xbXBSU2tHNFFrQXZPYmxyM0dtOE02UjJ6cl9aVG5ySllKMDRIakpvWg?oc=5",
+      "published_at": "2026-12-28T20:39:24.000Z",
+      "location": "Bloemfontein / Mangaung",
+      "status": "baseline",
+      "id": "a09f0f748ab3921c2c1f7f2088989a6550d84a73bc83851467282358fb4b2517",
+      "discovered_at": "2026-12-30T08:18:04.492Z"
+    },
+    {
+      "title": "AfriForum says Mangaung landmarks no longer at risk",
+      "source": "SABC News",
+      "source_domain": "sabcnews.com",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUDJsM05DY01qMkJWdXEyVXpuTXpCMmd0aTNfeDA3XzhoNmtNVmVnaUdrWDVRdFVENFAxcjVyczIxdjZ2TGpiQlhBNXV1LWFGR0FuN3FpLXlKY1hTZTczTGx1Q3lSYkg3ME13ZDlnTFZMa2hZTWtZQ2p4VDFGV0FQQjY2bHU3MFJXS0wzMTJ3bw?oc=5",
+      "published_at": "2026-12-28T20:39:24.000Z",
+      "location": "Bloemfontein / Mangaung",
+      "status": "baseline",
+      "id": "26e57f3dcbee598b2d4d0620194e503fdc1f2074723e10a5ea710bce79b8dd91",
+      "discovered_at": "2026-12-30T08:18:04.492Z"
+    },
+    {
+      "title": "Axe-throwing, virtual reality coming to Mimosa Mall in Bloemfontein",
+      "source": "OFM News",
+      "source_domain": "ofm.co.za",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ0x0X3ZsX0lpMS1RTWI3UU96NDVtRF9ZcHhOT3gtWTJXcHFOeEhiR3VWaVlqd0F0V18yd1c4Q1R5MVdkdDY1ZDk2dW92V0JocGFUYUhZdjM4TlJIV1hDR1pfOVZYUC1pS1NtRmlpT1JTNzl6X2NUWUlGeTZtUzhmeHI0ZTVCVzJUZjMyeGpvSXl0MWprNDlpbDlfbHczT2pLSWE5T1pTWkZKb1lrT25yclJNYw?oc=5",
+      "published_at": "2026-12-28T06:31:00.000Z",
+      "location": "Bloemfontein / Mangaung",
+      "status": "baseline",
+      "id": "1007a4c81ad95bcc874eab3e006b120288f1d6b95109d6cd65365e5f2c5f8523",
+      "discovered_at": "2026-12-30T08:18:04.492Z"
+    },
+    {
+      "title": "PENCIL IN: 26 December 2026",
+      "source": "Bloemfontein Courant",
+      "source_domain": "bloemfonteincourant.co.za",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DZldPSHBQRHZqTTUzNEVBd08xNFFDeTdSaXRacEdlUlhkQ0xXNzJ0VWgzem8tbUhZVWdBSFR3QmxZbnVtLXNRUjhvRGJhRlFYcjhnNWhFV3ZlQmNGa0dKSElGUFVKRHZtSndGMTZqeVgxT00?oc=5",
+      "published_at": "2026-12-26T08:00:00.000Z",
+      "location": "Bloemfontein / Mangaung",
+      "status": "baseline",
+      "id": "df3c5f710f89bb9d8af68de7bd15020db55b4150f5c887883cb78b3823b55312",
+      "discovered_at": "2026-12-30T08:18:04.492Z"
+    }
+  ],
+  "lastScan": "2026-12-30T08:18:04.492Z",
+  "sourceHealth": [
+    {
+      "name": "Navalsig / Naval Sig",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Bloemfontein / Mangaung",
+      "ok": true,
+      "count": 20
+    }
+  ]
 }
