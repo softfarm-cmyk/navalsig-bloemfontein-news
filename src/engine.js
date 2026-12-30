@@ -52,6 +52,19 @@ export function reserve(state,runId,now=Date.now()){
  }
  return output;
 }
+// This app may publish to only our Navalsig Page. A user token, other Page's
+// token, or mismatched Page ID must never reserve or publish a news item.
+export async function verifyFacebookPage(config,fetcher=fetch){
+ if(!/^\d+$/.test(config.pageId||'')||!/^v\d+\.\d+$/.test(config.version||'')||!config.token)return false;
+ try{
+  const url=new URL('https://graph.facebook.com/'+config.version+'/me');
+  url.searchParams.set('fields','id,name');
+  const response=await fetcher(url.toString(),{headers:{Authorization:'Bearer '+config.token},signal:AbortSignal.timeout(15000)});
+  if(!response.ok)return false;
+  const body=await response.json();
+  return String(body.id)===config.pageId&&body.name==='Navalsig & Bloemfontein News';
+ }catch{return false}
+}
 export async function publish(state,runId,config,fetcher=fetch){
  const result=structuredClone(state);
  const candidate=result.articles.find(a=>a.status==='posting'&&a.attempt_id===runId);
