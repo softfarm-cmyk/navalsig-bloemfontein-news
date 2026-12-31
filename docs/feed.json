@@ -1,16 +1,16 @@
 {
-  "lastScan": "2026-12-31T22:49:30.783Z",
+  "lastScan": "2026-12-31T23:51:40.994Z",
   "initialized": true,
   "sourceHealth": [
     {
       "name": "Navalsig / Naval Sig",
-      "ok": true,
+      "ok": false,
       "count": 0
     },
     {
       "name": "Bloemfontein / Mangaung",
-      "ok": true,
-      "count": 20
+      "ok": false,
+      "count": 0
     }
   ],
   "articles": [
