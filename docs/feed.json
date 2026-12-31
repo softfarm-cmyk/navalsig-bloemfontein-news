@@ -1,5 +1,5 @@
 {
-  "lastScan": "2026-12-31T22:16:07.050Z",
+  "lastScan": "2026-12-31T22:49:30.783Z",
   "initialized": true,
   "sourceHealth": [
     {
@@ -9,8 +9,8 @@
     },
     {
       "name": "Bloemfontein / Mangaung",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 20
     }
   ],
   "articles": [
