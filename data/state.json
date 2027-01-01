@@ -125,7 +125,7 @@
       "discovered_at": "2026-12-30T08:18:04.492Z"
     }
   ],
-  "lastScan": "2027-01-01T10:13:54.453Z",
+  "lastScan": "2027-01-01T11:31:13.644Z",
   "sourceHealth": [
     {
       "name": "Navalsig / Naval Sig",
@@ -134,8 +134,8 @@
     },
     {
       "name": "Bloemfontein / Mangaung",
-      "ok": true,
-      "count": 20
+      "ok": false,
+      "count": 0
     }
   ]
 }
