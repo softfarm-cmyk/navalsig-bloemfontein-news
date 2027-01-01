@@ -121,11 +121,11 @@
       "discovered_at": "2026-12-30T08:18:04.492Z"
     }
   ],
-  "lastScan": "2027-01-01T00:21:01.186Z",
+  "lastScan": "2027-01-01T01:33:27.639Z",
   "sourceHealth": [
     {
       "name": "Navalsig / Naval Sig",
-      "ok": false,
+      "ok": true,
       "count": 0
     },
     {
