@@ -1,5 +1,5 @@
 {
-  "lastScan": "2027-01-02T09:10:26.847Z",
+  "lastScan": "2027-01-02T10:14:35.410Z",
   "initialized": true,
   "sourceHealth": [
     {
@@ -14,6 +14,15 @@
     }
   ],
   "articles": [
+    {
+      "id": "c3c88bef6f8e7cea3e9782829bdf7139fb309289bf4e1224686749e2bf7290a8",
+      "title": "Operation clears illegal occupants from Arthur Nathan swimming pool in Bloemfontein",
+      "source": "novanews.co.za",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOR25wanJBeXdHVGFzVGRHSmhqSFRaeEZ4R2hYSDVvMERLOENLeGJrWW5GaEcxWDhDZGZsNUotYlRTYUs2ZEp4ZEJ0NjVjUzBvV0JMVlJjcG9uLXRTUmRKeE82T09iYXh2MHdBMWt3XzdjdXJjLVo1SXA0TEdRbk1sa0pqbG9FVFptZzRRbU54YnlQQURWYVVVZFBMblVpRXhXUGZtWFpPeFhISUtYTEFvZTlDWnU1MlFTbk95Z3QzdEdsUQ?oc=5",
+      "location": "Bloemfontein / Mangaung",
+      "published_at": "2027-01-02T07:50:37.000Z",
+      "status": "eligible"
+    },
     {
       "id": "592cb4eb9a90903121edf38d66b328f64892b428664213d6f1800150e19b4dc9",
       "title": "MEC Mahlatsi condemns laundry vandalism that threatens hospital services in Bloemfontein",
