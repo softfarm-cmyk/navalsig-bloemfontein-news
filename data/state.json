@@ -76,7 +76,9 @@
     "789f6b4f322f559c5d3f9401ec9cc4699e14cc4eb7a28541692fefc37fac4eba": "2027-01-01T20:23:16.832Z",
     "0274b5bdda89ea1eff1877c46db5181b677897e539143f7a4eccd7fdfbb653ed": "2027-01-01T20:23:16.832Z",
     "72e2f90b9455a4223548ad105b312a2981e0a62c12b9c0e59e9fa7b9e2c2acbd": "2027-01-01T23:25:11.532Z",
-    "656b2b6fedf8ed48cfb325e28b9f751e4e2821c133b27bfa75d2ed0a7e26fe4f": "2027-01-01T23:25:11.532Z"
+    "656b2b6fedf8ed48cfb325e28b9f751e4e2821c133b27bfa75d2ed0a7e26fe4f": "2027-01-01T23:25:11.532Z",
+    "f1ecdbac0426d1a481eb7c18dc05d6f3e7ad31d046760e1b1d38e78fa7eccc1d": "2027-01-02T03:30:59.587Z",
+    "50ccd31ffb637b03fefdac4756aa063dfe26dda0ede81930e327e4ad3a9929dc": "2027-01-02T03:30:59.587Z"
   },
   "articles": [
     {
@@ -135,7 +137,7 @@
       "discovered_at": "2026-12-30T08:18:04.492Z"
     }
   ],
-  "lastScan": "2027-01-02T02:53:04.480Z",
+  "lastScan": "2027-01-02T03:30:59.587Z",
   "sourceHealth": [
     {
       "name": "Navalsig / Naval Sig",
